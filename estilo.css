@@ -1,0 +1,24 @@
+h1{
+    color: rgb(1, 32, 59);
+    font-size: 65px;
+    font-family: 'Courier New', Courier, monospace;
+}
+h2{
+    color: rgb(3, 77, 119);
+    font-size: 50px;
+    font-family: 'Courier New', Courier, monospace;
+}
+h3{
+    color: rgb(24, 107, 107);
+    font-size: 25px;
+    font-family: 'Courier New', Courier, monospace;
+}
+p{
+    color: rgb(20, 20, 20);
+    font-size: 15px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+img{
+    width: 400px;
+}
